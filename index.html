@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>Happy Birthday Najwa</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="light-mode">
+    <!-- Underwater Background Elements -->
+    <div class="ocean">
+      <div class="water"></div>
+      <div class="hearts">
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+        <div class="heart">❤️</div>
+      </div>
+      <div class="seaweed">
+        <div class="seaweed-1"></div>
+        <div class="seaweed-2"></div>
+        <div class="seaweed-3"></div>
+      </div>
+      <div class="coral">
+        <div class="coral-1"></div>
+        <div class="coral-2"></div>
+      </div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+      <span class="surface">Night /</span>
+      <span class="deep">Light</span>
+    </button>
+
+    <!-- Audio Player -->
+    <div class="audio-player">
+      <audio id="birthdayMusic" controls loop>
+        <source src="musik/Terindah Di Hidupku .mp3" type="audio/mpeg" />
+        Browser Anda tidak mendukung elemen audio.
+      </audio>
+    </div>
+
+    <!-- HOME PAGE SECTION (visible by default) -->
+    <div id="homePage" class="page active-page">
+      <div class="container">
+        <!-- Header -->
+        <div class="header">
+          <h1 class="glow">Happy Birthday Najwa ❤️</h1>
+          <p class="subtitle">
+            Among all the wonders in the world, you are my favorite.
+          </p>
+        </div>
+
+        <!-- Photo Gallery - Polaroid Style -->
+        <div class="photo-gallery">
+          <h2 class="section-title">A journey of love and memories</h2>
+          <div class="polaroid-grid">
+            <!-- Polaroid 1 -->
+            <div class="polaroid-card">
+              <div class="polaroid-image-container">
+                <img
+                  src="photo1.png"
+                  alt="njwa and me 1"
+                  class="polaroid-image"
+                />
+              </div>
+              <div class="polaroid-caption">
+                <p>I</p>
+              </div>
+            </div>
+
+            <!-- Polaroid 2 -->
+            <div class="polaroid-card">
+              <div class="polaroid-image-container">
+                <img
+                  src="photo2.jpeg"
+                  alt="njwa and me 2"
+                  class="polaroid-image"
+                />
+              </div>
+              <div class="polaroid-caption">
+                <p>Love</p>
+              </div>
+            </div>
+
+            <!-- Polaroid 3 -->
+            <div class="polaroid-card">
+              <div class="polaroid-image-container">
+                <img
+                  src="photo3.png"
+                  alt="njwa and me 3"
+                  class="polaroid-image"
+                />
+              </div>
+              <div class="polaroid-caption">
+                <p>You</p>
+              </div>
+            </div>
+
+            <!-- Polaroid 4 -->
+            <div class="polaroid-card">
+              <div class="polaroid-image-container">
+                <img
+                  src="photo4.jpeg"
+                  alt="njwa and me 4"
+                  class="polaroid-image"
+                />
+              </div>
+              <div class="polaroid-caption">
+                <p>Always</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Letter Button Section -->
+        <div class="letter-section">
+          <h2 class="section-title">A message for Najwa</h2>
+          <p class="section-subtitle">birthday letter for you</p>
+
+          <div class="button-wrapper">
+            <button class="open-letter-btn" id="openLetterBtn">
+              <span class="btn-text">Read My Message ❤️ </span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LETTER PAGE SECTION (hidden by default) -->
+    <div id="letterPage" class="page">
+      <div class="letter-container">
+        <!-- Back Button -->
+        <button class="back-button" id="backButton">← Back</button>
+
+        <!-- Letter Content -->
+        <div class="birthday-letter">
+          <div class="letter-header">
+            <h2>For to Najwa ❤️,</h2>
+            <div class="date">09 Juni 2026</div>
+          </div>
+
+          <div class="letter-body">
+            <p class="letter-paragraph">
+              Hari ini adalah hari spesial karena hari ini dunia kedatangan
+              seseorang yang kemudian menjadi sangat berarti dalam hidupku.
+              Terima kasih sudah hadir, memberikan warna, tawa, dan kebahagiaan
+              dalam setiap hariku.
+            </p>
+            <p class="letter-paragraph">
+              Di usia yang baru ini, aku berharap kamu selalu diberi kesehatan,
+              kebahagiaan, dan kemudahan dalam meraih semua impianmu. Semoga
+              setiap langkah yang kamu ambil membawa kebaikan dan keberhasilan
+              yang kamu harapkan.
+            </p>
+            <p class="letter-paragraph">
+              Aku bersyukur bisa mengenalmu, mencintaimu, dan tumbuh bersamamu.
+              Terima kasih karena selalu menjadi tempatku bercerita, berbagi,
+              dan pulang. Semoga hubungan kita semakin kuat, penuh cinta, dan
+              dipenuhi banyak kenangan indah yang akan kita ciptakan bersama.
+            </p>
+            <p class="letter-paragraph">
+              Selamat bertambah usia, Sayang. Tetaplah menjadi pribadi yang
+              baik, kuat, dan luar biasa seperti yang selama ini aku kenal. Aku
+              mencintaimu lebih dari yang bisa diungkapkan dengan kata-kata.
+            </p>
+          </div>
+
+          <div class="letter-footer">
+            <p>With love ❤️,</p>
+            <p class="signature">Adittia</p>
+          </div>
+        </div>
+
+        <!-- Bottom Back Button (for convenience) -->
+        <div class="back-bottom">
+          <button class="back-button secondary" id="backButtonBottom">
+            ← Back to Home
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
